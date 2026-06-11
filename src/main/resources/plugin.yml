@@ -1,0 +1,31 @@
+name: Huzuni-AntiCheat
+version: 1.0.0
+description: Advanced anticheat system for Paper 1.16.5
+authors: [Huzuni Team]
+main: com.huzuni.anticheat.HuzuniPlugin
+commands:
+  ac:
+    description: AntiCheat command
+    usage: /ac <reload|stats|player>
+    aliases: [anticheat]
+  acwarn:
+    description: Warn a player
+    usage: /acwarn <player> <reason>
+    permission: huzuni.warn
+  acban:
+    description: Ban a player
+    usage: /acban <player> <reason>
+    permission: huzuni.ban
+permissions:
+  huzuni.admin:
+    description: Access to anticheat admin commands
+    default: op
+  huzuni.warn:
+    description: Can warn players
+    default: op
+  huzuni.ban:
+    description: Can ban players
+    default: op
+  huzuni.bypass:
+    description: Bypass anticheat checks
+    default: false

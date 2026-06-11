@@ -1,0 +1,33 @@
+name: Huzuni-AntiCheat
+version: 1.0.0
+description: Advanced anticheat system for Paper 1.16.5
+authors: [Huzuni Team]
+main: com.huzuni.anticheat.HuzuniPlugin
+
+anticheat:
+  enabled: true
+  violations-threshold: 50
+  auto-ban-threshold: 100
+  violation-decay-ticks: 200
+  notify-admins: true
+  log-to-file: true
+  
+  checks:
+    aimbot:
+      enabled: true
+      sensitivity: 2
+    speed:
+      enabled: true
+      sensitivity: 2
+    killaura:
+      enabled: true
+      sensitivity: 3
+    nofall:
+      enabled: true
+      sensitivity: 2
+    flight:
+      enabled: true
+      sensitivity: 3
+    badpackets:
+      enabled: false
+      sensitivity: 1

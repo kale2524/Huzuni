@@ -1,15 +1,36 @@
-/bin
-/conf
-/docs
-/eclipse
-/jars
-/lib
-/logs
-/mappingviewer
-/reobf
-/runtime
-/temp
-/src/minecraft/mcp
-/src/minecraft/Start.java
-/src/minecraft/net/minecraft
-/src.BAK
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+target/
+build/
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# Maven
+.m2/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+
+# Project specific
+plugins/Huzuni/
+violations.log
